@@ -31,7 +31,7 @@ Feature: Login
     @Negative 
     
     Scenario: Login with empty username 
-    When User doesnot enter username
+    When User enters username ""
     And User enters password "secret_sauce"
     And User clicks on login button
     Then User should see error message "Epic sadface: Username is required"
@@ -39,14 +39,14 @@ Feature: Login
     @Negative
     Scenario: Login with empty password 
     When User enters username "standard_user"
-    And User doesnot enter password
+    And User enters password ""
     And User clicks on login button
     Then User should see error message "Epic sadface: Password is required"
     
     @Negative
     Scenario: Login with both empty fields 
-    When User doesnot enter username
-    And User  doesnot enter password
+    When User enters username ""
+    And User enters password ""
     And User clicks on login button
     Then User should see error message "Epic sadface: Username is required"    
     
