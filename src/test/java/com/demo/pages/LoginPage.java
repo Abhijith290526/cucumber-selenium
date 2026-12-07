@@ -16,7 +16,8 @@ public class LoginPage {
     By pageTitle = By.className("title");
     
 
-    public LoginPage(WebDriver driver, WebDriverWait wait) {
+    public LoginPage(WebDriver driver, WebDriverWait wait) 
+    {
         this.driver = driver;
         this.wait = wait;
     }
