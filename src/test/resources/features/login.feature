@@ -22,6 +22,13 @@ Feature: Login
     Then User should see error message "Epic sadface: Username and password do not match any user in this service"
     
     @Negative
+    Scenario: Login with invalid username 
+    When User enters username "wrong_user1"
+    And User enters password "secret_sauce1"
+    And User clicks on login button
+    Then User should see error message "Epic sadface: Username and password do not match any user in this service"
+    
+    @Negative
     Scenario: Login with invalid password
     When User enters username "standard_user"
     And User enters invalid password "wrong_password" 
